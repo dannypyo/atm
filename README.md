@@ -1,0 +1,1 @@
+A simple ATM simulation built in Python that demonstrates how decorators can enhance functions by adding features like logging, authorization, validation, and execution timing. This project simulates basic banking operations using an in-memory database. It focuses on clean code design by separating concerns using decorators instead of repeating logic inside each function.
